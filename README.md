@@ -24,7 +24,7 @@ vscodevim 本身提供了输入法切换机制，但需要配合外部切换程�
 
 ## 构建
 
-## CMake
+### CMake
 
 ```shell
 md build
@@ -33,7 +33,7 @@ cmake ..
 cmake --build . --config Release
 ```
 
-## XMake
+### XMake
 
 ```shell
 xmake f -m release
