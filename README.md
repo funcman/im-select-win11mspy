@@ -45,7 +45,7 @@ xmake run im-select-win11mspy
 在vscode的settings.json里添加如下配置：
 ```json
     "vim.autoSwitchInputMethod.enable": true,
-    "vim.autoSwitchInputMethod.defaultIM": "EN",
+    "vim.autoSwitchInputMethod.defaultIM": "NON-ZH",
     "vim.autoSwitchInputMethod.obtainIMCmd": "C:\\im-select-win11mspy.exe",
     "vim.autoSwitchInputMethod.switchIMCmd": "C:\\im-select-win11mspy.exe {im}"
 ```
