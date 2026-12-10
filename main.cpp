@@ -1,4 +1,4 @@
-﻿
+
 #define UNICODE
 
 #include <UIAutomation.h>
@@ -144,7 +144,8 @@ ImeButton GetImeButton(const CliOptions& options) {
 CliOptions ChineseOptions() {
     CliOptions options;
     options.taskbar_name = L"任务栏";
-    options.ime_capture_re = L"托盘输入指示器\\s+(\\w+)";
+    options.ime_capture_re =
+        L"(?:托盘输入指示器|任务栏输入指示)\\s+(\\w+)";
     options.switch_keys = L"shift";
     return options;
 }
